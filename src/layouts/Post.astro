@@ -1,0 +1,11 @@
+---
+import Base from './Base.astro';
+const { title, date } = Astro.props;
+---
+
+<Base title={title ? `${title} — Mi Blog` : 'Mi Blog'}>
+  <article class="post-wrap markdown">
+    {title ? <header><h1>{title}</h1>{date ? <p class="muted">{date}</p> : null}</header> : null}
+    <slot />
+  </article>
+</Base>

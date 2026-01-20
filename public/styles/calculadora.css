@@ -1,0 +1,11 @@
+/* Estilos de la calculadora - no sobreescribe body para respetar el layout */
+.calculadora{width:360px;margin:2rem auto;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+.screen{width:100%;height:72px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:linear-gradient(180deg,#0b1220,#07121a);color:#e6eef8;padding:0 12px;font-size:2rem;text-align:right;box-sizing:border-box}
+.btn{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+button{height:56px;border-radius:8px;border:none;background:rgba(255,255,255,0.03);color:var(--muted);font-weight:600;font-size:1.1rem;cursor:pointer;transition:transform .08s ease,background .12s ease}
+button:active{transform:translateY(1px)}
+button:hover{background:rgba(255,255,255,0.05);color:var(--text)}
+button.operador{background:linear-gradient(180deg,#ff8a00,#ff6a00);color:#fff}
+button.equal{background:linear-gradient(180deg,#06b6d4,#0898b8);color:#042;grid-column:span 2}
+button.clear{background:#e6e6e6;color:#111;grid-column:span 2}
+@media (max-width:420px){.calculadora{width:94vw}.screen{font-size:1.4rem;height:56px}}

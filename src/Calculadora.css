@@ -1,0 +1,20 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f9;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.calculadora {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px 0px #0000001a;
+}
+
+.screen {
+
+/* placeholder: original moved to archived/Calculadora.css and public/styles/calculadora.css */
+    border: none;

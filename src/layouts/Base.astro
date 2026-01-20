@@ -1,0 +1,35 @@
+---
+const { title = 'Blog - Ejercicio' } = Astro.props;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="container">
+          <a class="brand" href="/">Mi Blog</a>
+          <nav>
+            <a href="/">Inicio</a>
+            <a href="/posts/post-1/">Posts</a>
+            <a href="/calculadora">Calculadora</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container content">
+        <slot />
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">© {new Date().getFullYear()} - Blog de ejemplo</div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<head>
+  <link rel="stylesheet" href="/styles/calculadora.css" />
+</head>
+
+<Base title="Calculadora — Mi Blog">
+  <div class="calculadora">
+    <input type="text" class="screen" id="pantalla" disabled />
+    <div class="btn">
+      <button type="button" class="operador" value="+">+</button>
+      <button type="button" class="operador" value="-">-</button>
+      <button type="button" class="operador" value="*">×</button>
+      <button type="button" class="operador" value="/">÷</button>
+
+      <button type="button" value="7">7</button>
+      <button type="button" value="8">8</button>
+      <button type="button" value="9">9</button>
+
+      <button type="button" value="4">4</button>
+      <button type="button" value="5">5</button>
+      <button type="button" value="6">6</button>
+
+      <button type="button" value="1">1</button>
+      <button type="button" value="2">2</button>
+      <button type="button" value="3">3</button>
+
+      <button type="button" value="0">0</button>
+      <button type="button" value=".">.</button>
+      <button type="button" class="clear" value="clear">C</button>
+
+      <button type="button" class="equal" value="=">=</button>
+    </div>
+  </div>
+
+  <script type="module" src="/js/calculadora.js" defer></script>
+</Base>
+ 

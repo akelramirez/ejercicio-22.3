@@ -1,0 +1,7 @@
+---
+const { title, excerpt, href } = Astro.props;
+---
+<article class="card">
+  <h3 class="card-title"><a href={href}>{title}</a></h3>
+  {excerpt ? <p class="card-excerpt">{excerpt}</p> : null}
+</article>

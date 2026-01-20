@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+---
+
+<Base title="Inicio — Mi Blog">
+  <section>
+    <h1>Bienvenido</h1>
+    <p>Blog de ejemplo creado con Astro</p>
+  </section>
+
+  <section class="grid">
+    <Card title="El creador de C++ tiene un mensaje para los futuros programadores" excerpt="No puedes aprender a programar por internet." href="/posts/post-1/" />
+    <Card title="Calculadora" excerpt="Una pequeña calculadora." href="/calculadora" />
+  </section>
+</Base>
