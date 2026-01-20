@@ -27,3 +27,5 @@ Despliegue en Vercel:
 - Crear cuenta en vercel.com (hay plan gratuito).
 - Conectar el repositorio (GitHub) o usar la CLI `vercel`.
 - Vercel detecta Astro y usa `npm run build`.
+
+# Autor: Akel Ramirez Campo.
